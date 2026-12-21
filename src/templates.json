@@ -1,0 +1,142 @@
+[
+  {
+    "id": "cold_shower_30",
+    "name": "30-Day Cold Shower",
+    "description": "Take a cold shower every morning. Photo proof of shower running or selfie after.",
+    "taskType": "custom",
+    "customTaskDescription": "Take a cold shower and describe how it felt (duration, temperature)",
+    "suggestedDuration": 30,
+    "suggestedStake": 50,
+    "category": "fitness"
+  },
+  {
+    "id": "gym_30",
+    "name": "30-Day Gym Streak",
+    "description": "Hit the gym every day for 30 days. GPS verification at your gym.",
+    "taskType": "gym",
+    "customTaskDescription": null,
+    "suggestedDuration": 30,
+    "suggestedStake": 100,
+    "category": "fitness"
+  },
+  {
+    "id": "morning_run_7",
+    "name": "Early Bird Run Week",
+    "description": "Go for a run before 7 AM every day. Screenshot of fitness app showing time.",
+    "taskType": "custom",
+    "customTaskDescription": "Completed morning run before 7 AM (include distance and time)",
+    "suggestedDuration": 7,
+    "suggestedStake": 50,
+    "category": "fitness"
+  },
+  {
+    "id": "pushups_30",
+    "name": "100 Pushups Daily",
+    "description": "Do 100 pushups every day (can be split). Video or count description.",
+    "taskType": "custom",
+    "customTaskDescription": "Completed 100 pushups today (sets and reps breakdown)",
+    "suggestedDuration": 30,
+    "suggestedStake": 50,
+    "category": "fitness"
+  },
+  {
+    "id": "leetcode_30",
+    "name": "LeetCode Daily",
+    "description": "Solve at least one LeetCode problem every day. Submit solution URL.",
+    "taskType": "leetcode",
+    "customTaskDescription": null,
+    "suggestedDuration": 30,
+    "suggestedStake": 75,
+    "category": "learning"
+  },
+  {
+    "id": "read_20_pages",
+    "name": "Read 20 Pages Daily",
+    "description": "Read at least 20 pages of a book every day. Photo of pages or describe what you read.",
+    "taskType": "custom",
+    "customTaskDescription": "Read 20+ pages today. Book title and what I learned:",
+    "suggestedDuration": 30,
+    "suggestedStake": 50,
+    "category": "learning"
+  },
+  {
+    "id": "learn_language",
+    "name": "Language Learning Streak",
+    "description": "Complete a language lesson daily (Duolingo, etc). Screenshot of daily streak.",
+    "taskType": "custom",
+    "customTaskDescription": "Completed language lesson today (app screenshot or lesson details)",
+    "suggestedDuration": 30,
+    "suggestedStake": 50,
+    "category": "learning"
+  },
+  {
+    "id": "wake_up_6am",
+    "name": "Wake Up at 6 AM",
+    "description": "Wake up by 6 AM every day. Photo proof with visible time.",
+    "taskType": "custom",
+    "customTaskDescription": "Woke up by 6 AM (screenshot of alarm or phone time)",
+    "suggestedDuration": 21,
+    "suggestedStake": 50,
+    "category": "productivity"
+  },
+  {
+    "id": "no_social_media",
+    "name": "Social Media Detox",
+    "description": "No social media for the day. Screenshot of screen time showing 0 mins.",
+    "taskType": "custom",
+    "customTaskDescription": "No social media today (screen time screenshot)",
+    "suggestedDuration": 7,
+    "suggestedStake": 75,
+    "category": "productivity"
+  },
+  {
+    "id": "deep_work_2h",
+    "name": "2 Hours Deep Work",
+    "description": "Complete 2 hours of uninterrupted deep work daily. Describe what you accomplished.",
+    "taskType": "custom",
+    "customTaskDescription": "2+ hours deep work completed. What I worked on:",
+    "suggestedDuration": 14,
+    "suggestedStake": 50,
+    "category": "productivity"
+  },
+  {
+    "id": "meditation_10",
+    "name": "Meditate 10 Minutes",
+    "description": "Meditate for at least 10 minutes daily. Screenshot from meditation app.",
+    "taskType": "custom",
+    "customTaskDescription": "Meditated for 10+ minutes (app screenshot or description)",
+    "suggestedDuration": 21,
+    "suggestedStake": 50,
+    "category": "health"
+  },
+  {
+    "id": "no_sugar_week",
+    "name": "No Sugar Week",
+    "description": "Avoid added sugar for 7 days. Describe your meals to confirm compliance.",
+    "taskType": "custom",
+    "customTaskDescription": "No added sugar today. What I ate:",
+    "suggestedDuration": 7,
+    "suggestedStake": 75,
+    "category": "health"
+  },
+  {
+    "id": "water_3l",
+    "name": "Drink 3L Water Daily",
+    "description": "Drink at least 3 liters of water every day. Photo of water tracker or bottles.",
+    "taskType": "custom",
+    "customTaskDescription": "Drank 3+ liters of water today (tracker screenshot or count)",
+    "suggestedDuration": 21,
+    "suggestedStake": 50,
+    "category": "health"
+  },
+  {
+    "id": "sleep_before_11",
+    "name": "Sleep Before 11 PM",
+    "description": "Be in bed by 11 PM every night. Screenshot of sleep app or phone lock time.",
+    "taskType": "custom",
+    "customTaskDescription": "In bed before 11 PM (sleep tracker or phone screen time)",
+    "suggestedDuration": 14,
+    "suggestedStake": 50,
+    "category": "health"
+  }
+]

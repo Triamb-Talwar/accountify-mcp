@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.pkl
+*.db
+*.log
+*.tgz
+data/
+lib/
+node_modules/
+.venv/
+__pycache__/
+.claude/
+firestore-debug.log
